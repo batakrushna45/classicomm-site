@@ -20,6 +20,7 @@ window.SITE_CONFIG = {
     tagline: "Holding ownership of equity and non-equity assets.",
     location: "Abu Dhabi Global Market, United Arab Emirates",
     email: "info@classicommholdings.com",
+    phone: "+971569027872",   // Mobile number shown under Contact, e.g. "+971 50 123 4567". Leave "" to hide.
   },
 
   /* ---------- Browser tab title and Google description ---------- */

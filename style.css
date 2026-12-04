@@ -105,7 +105,7 @@ form .btn{width:100%;margin-top:8px;padding:18px}
 .status{text-align:center;margin-top:20px;min-height:1.6em}
 .status.ok{color:#2e6b3f!important}.status.bad{color:#b03a2e!important}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.direct{margin-top:40px;font-size:.92rem}
+.direct{margin-top:40px;font-size:.92rem}.direct p+p{margin-top:6px}
 
 footer{padding:50px 6vw;background:var(--dark)}
 footer p{color:rgba(255,255,255,.75);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}

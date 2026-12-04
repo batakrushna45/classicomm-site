@@ -95,6 +95,8 @@
   });
   $("submitBtn").textContent = L.submit || "Send";
   var ml = $("mailLink"); ml.textContent = C.company.email; ml.href = "mailto:" + C.company.email;
+  var ph = (C.company.phone || "").trim();
+  if (ph) { var pl = $("phoneLink"); pl.textContent = ph; pl.href = "tel:" + ph.replace(/[^+\d]/g, ""); $("phoneLine").hidden = false; }
 
   var form = $("enquiry"), area = $("f-comments"), counter = $("count"), status = $("status"), btn = $("submitBtn");
 
